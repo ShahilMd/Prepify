@@ -21,7 +21,7 @@ const Navbar = () => {
           <div className="flex items-center justify-between h-20 px-6">
             <div className="flex items-center gap-8">
                 <Link to="/">
-                <p className="text-2xl font-bold text-gradient">RESUMIND</p>
+                <img className="w-25" src="./images/logo.png"/>
                 </Link>
             </div>
             
